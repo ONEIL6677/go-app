@@ -7,6 +7,10 @@ This is a simple website written in Golang. It uses the `net/http` package to se
 To run the server, execute the following command:
 
 ```bash
+sudo apt  install golang-go
+```
+
+```bash
 go run main.go
 ```
 
